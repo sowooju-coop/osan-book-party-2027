@@ -22,7 +22,7 @@
   <link href="https://fonts.googleapis.com/css2?family=Nanum+Myeongjo:wght@400;700;800&display=swap" rel="stylesheet">
   <link href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" rel="stylesheet">
   <link rel="preload" as="image" href="./assets/poster-small-v4.jpg?v=4a2" fetchpriority="high">
-  <link rel="stylesheet" href="./assets/invitation.css?v=4a3">
+  <link rel="stylesheet" href="./assets/invitation.css?v=4a5">
   <script>if(/[?&]mode=wall(&|$)/.test(location.search))document.documentElement.classList.add("wall-mode");</script>
 </head>
 <body class="no-js">
@@ -49,18 +49,18 @@
   <header class="cover-screen frame" id="cover" aria-labelledby="event-title">
     <div class="cover-copy">
       <h1 id="event-title"><span class="title-main">출판기념회</span><span class="title-intro">AI로 만드는 화목마을 이야기 그림책</span></h1>
-      <dl class="hero-details"><div><dt>날짜</dt><dd><time datetime="2027-01-12T10:00+09:00">2027. 1. 12.(화)</time></dd></div><div><dt>시간</dt><dd>오전 10시</dd></div><div><dt>장소</dt><dd>오산시청 본관 2층 물향기실</dd></div></dl>
+      <dl class="hero-details"><div><dt>날짜</dt><dd><time datetime="2027-01-12T10:00+09:00">2027. 1. 12.(화)</time></dd></div><div><dt>시간</dt><dd>오전 10시</dd></div><div><dt>장소</dt><dd>오산시청 <span class="place-room">본관 2층 물향기실</span></dd></div></dl>
     </div>
     <div class="book-assembly" id="book-assembly">
     <div class="book-stage" id="book-stage" aria-hidden="true">
       <div class="book-pages"></div>
       <div class="book-inner"><svg><use href="#ginkgo"/></svg><span>이야기가<br>펼쳐집니다</span><div class="page-river"></div></div>
-      <div class="book-cover"><div class="book-face book-front"><img src="./assets/opening-cover.jpg" alt="" width="648" height="778" fetchpriority="high"><svg class="book-title-leaf"><use href="#ginkgo"/></svg><span class="book-type">나만의<br>그림책</span><svg class="book-title-flower"><use href="#cosmos"/></svg></div><div class="book-face book-back"><svg><use href="#ginkgo"/></svg><div class="page-river"></div></div></div>
+      <div class="book-cover"><div class="book-face book-front"><img src="./assets/opening-cover.jpg" alt="" width="648" height="778" fetchpriority="high"><svg class="book-title-leaf"><use href="#ginkgo"/></svg><span class="book-type">화목마을<br>이야기<br>그림책</span><svg class="book-title-flower"><use href="#cosmos"/></svg></div><div class="book-face book-back"><svg><use href="#ginkgo"/></svg><div class="page-river"></div></div></div>
     </div>
     <button class="open-button" id="open-book" type="button" aria-controls="invitation" aria-expanded="false"><svg class="ribbon-leaf" aria-hidden="true"><use href="#ginkgo"/></svg><span>눌러서 펼치기</span><svg class="open-arrow" aria-hidden="true"><use href="#arrow"/></svg></button>
     </div>
   </header>
-  <main class="invitation frame" id="invitation" tabindex="-1" aria-label="AI로 만드는 나만의 그림책 출판기념회 초대장">
+  <main class="invitation frame" id="invitation" tabindex="-1" aria-label="AI로 만드는 화목마을 이야기 그림책 출판기념회 초대장">
     <section class="page-section poster-section" aria-labelledby="poster-title">
       <h2 id="poster-title">행사 포스터</h2>
       <a class="poster-paper" id="poster-open" href="./assets/poster-v4.jpg?v=4a2" aria-label="행사 포스터 크게 보기" aria-describedby="poster-hint"><img src="./assets/poster-small-v4.jpg?v=4a2" alt="출판기념회 · AI로 만드는 화목마을 이야기 그림책 행사 포스터. 마을 그림책 2종 · 수강생 개인 그림책 12권. 2027. 1. 12.(화) 오전 10시, 오산시청 본관 2층 물향기실. 참석 신청 QR 코드. 오산시 도시재생현장지원센터." width="900" height="1200" loading="eager" decoding="async" fetchpriority="high"></a>
@@ -68,8 +68,8 @@
     </section>
     <section class="page-section welcome" aria-labelledby="welcome-title">
       <p class="section-kicker"><svg aria-hidden="true"><use href="#ginkgo"/></svg>초대의 글</p>
-      <h2 id="welcome-title">AI로 만드는<br>나만의 그림책,<br>드디어 세상에 나왔습니다</h2>
-      <div class="welcome-copy"><p>오산 시민이 함께 만든 AI 그림책의<br>출판을 기념하는 자리를 마련하였습니다.</p><p>바쁘시더라도 귀한 걸음으로 함께해 주시어<br>자리를 빛내 주시기를 정중히 바랍니다.</p></div>
+      <h2 id="welcome-title">AI로 만드는<br>화목마을 이야기 그림책,<br>드디어 세상에 나왔습니다</h2>
+      <div class="welcome-copy"><p>마음속에 품었던 이야기가 그림이 되고, <br>한 권의 책이 되었습니다.</p><p>오산 시민이 함께 만든 그림책의 <br>출판을 기념하는 자리에 정중히 초대합니다. <br>오셔서 따뜻한 시작을 함께해 주세요.</p></div>
       <div class="welcome-art" role="img" aria-label="햇살 드는 원목 테이블 위의 노란 은행잎"></div>
     </section>
     <section class="page-section schedule" aria-labelledby="schedule-title">
@@ -79,25 +79,20 @@
       <dl class="details"><div><dt>날짜</dt><dd><time datetime="2027-01-12T10:00+09:00">2027. 1. 12.(화)</time></dd></div><div><dt>시간</dt><dd>오전 10시</dd></div><div><dt>장소</dt><dd>오산시청<br>본관 2층 물향기실</dd></div></dl>
       <div class="visit-actions"><a class="button visit-button calendar-button" href="./event.ics?v=2" download="그림책-출판기념회.ics"><svg aria-hidden="true"><use href="#calendar"/></svg><span>캘린더에 저장</span><svg class="action-arrow" aria-hidden="true"><use href="#arrow"/></svg></a><a class="button visit-button naver-button" href="https://map.naver.com/p/search/%EC%98%A4%EC%82%B0%EC%8B%9C%EC%B2%AD" target="_blank" rel="noopener noreferrer" aria-label="네이버지도에서 오산시청 검색 (새 창)"><svg aria-hidden="true"><use href="#pin"/></svg><span>네이버지도</span><svg class="action-arrow" aria-hidden="true"><use href="#arrow"/></svg></a><a class="button visit-button kakao-button" href="https://map.kakao.com/link/search/%EC%98%A4%EC%82%B0%EC%8B%9C%EC%B2%AD" target="_blank" rel="noopener noreferrer" aria-label="카카오맵에서 오산시청 검색 (새 창)"><svg aria-hidden="true"><use href="#pin"/></svg><span>카카오맵</span><svg class="action-arrow" aria-hidden="true"><use href="#arrow"/></svg></a></div>
     </section>
-    <section class="page-section program" aria-labelledby="program-title">
-      <p class="section-label"><span>02</span> 이날의 차례</p>
-      <h2 id="program-title">함께 펼칠<br>네 장의 이야기</h2>
-      <ol class="chapter-list"><li><span class="chapter">1장</span><p>작가 소개 및 그림책 낭독</p></li><li><span class="chapter">2장</span><p>그림책 전달식 및 기념촬영</p></li><li><span class="chapter">3장</span><p>축하 꽃다발 전달</p></li><li><span class="chapter">4장</span><p>작가 사인회 및 포토존</p></li></ol>
-    </section>
     <section class="page-section books" aria-labelledby="books-title">
-      <p class="section-label"><span>03</span> 오늘의 그림책</p>
+      <p class="section-label"><span>02</span> 오늘의 그림책</p>
       <h2 id="books-title">세상에 건네는 이야기</h2>
       <p class="books-note">마을 그림책 2종 · 수강생 개인 그림책 12권</p>
       <ul class="title-list"><li><div class="book-thumbnail"><span class="cover-placeholder">표지 준비 중</span><img class="featured-cover" data-cover-src="./assets/book1-cover.jpg" alt="은행나무 아래 도깨비의 장단 앞표지" width="900" height="965" decoding="async" hidden></div><h3><span class="book-title-line">은행나무 아래</span><span class="book-title-line">도깨비의 장단</span></h3></li><li><div class="book-thumbnail"><span class="cover-placeholder">표지 준비 중</span><img class="featured-cover" data-cover-src="./assets/book2-cover.jpg" alt="오산천 뚝방길의 기억, 새장터 앞표지" width="900" height="965" decoding="async" hidden></div><h3><span class="book-title-line">오산천 뚝방길의 기억,</span><span class="book-title-line">새장터</span></h3></li></ul>
     </section>
     <section class="page-section qr-section" aria-labelledby="apply-title">
-      <p class="section-label"><span>04</span> 참여 신청</p>
+      <p class="section-label"><span>03</span> 참석 신청</p>
       <h2 id="apply-title">함께할 자리를 신청해 주세요</h2>
       <div class="qr-placeholder" id="qr-placeholder" hidden><svg aria-hidden="true"><use href="#qr"/></svg><p>QR 코드 준비 중</p></div>
-      <div class="apply-card" id="qr-ready"><img id="qr-image" class="qr-image" src="./assets/qr-apply.png" alt="참여 신청 페이지로 연결되는 QR 코드" width="594" height="594" decoding="async"><div class="apply-side"><p>QR을 찍거나<br>버튼을 눌러 주세요</p><a id="qr-link" class="button apply-button" href="https://gw.sowooju.com/e/mpxazt" target="_blank" rel="noopener noreferrer" aria-label="참여 신청 바로가기 (새 창)"><span>신청 바로가기</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></div></div>
+      <div class="apply-card" id="qr-ready"><img id="qr-image" class="qr-image" src="./assets/qr-apply.png" alt="참석 신청 페이지로 연결되는 QR 코드" width="594" height="594" decoding="async"><div class="apply-side"><p>QR을 찍거나<br>버튼을 눌러 주세요</p><a id="qr-link" class="button apply-button" href="https://gw.sowooju.com/e/mpxazt" target="_blank" rel="noopener noreferrer" aria-label="참석 신청 바로가기 (새 창)"><span>신청 바로가기</span><svg aria-hidden="true"><use href="#arrow"/></svg></a></div></div>
     </section>
     <section class="page-section cheer-section" id="cheer" aria-labelledby="cheer-title">
-      <p class="section-label"><span>05</span> 응원 은행나무</p>
+      <p class="section-label"><span>04</span> 응원 은행나무</p>
       <h2 id="cheer-title">응원의 잎을 달아 주세요</h2>
       <p class="cheer-lead">남겨 주신 글은 은행잎이 되어 나무에 달립니다.</p>
       <div class="cheer-tree" id="cheer-tree"><div class="tree-art"><img src="./assets/ginkgo-tree.jpg" alt="" width="1600" height="900" decoding="async" loading="lazy"><div class="cheer-leaves" id="cheer-leaves" role="list" aria-label="응원 잎"></div></div></div>
